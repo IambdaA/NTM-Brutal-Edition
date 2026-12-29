@@ -1,4 +1,4 @@
-# NTM Continuum modpack
+# NTM Brutal Edition
 
 A [packwiz](https://packwiz.infra.link/) modpack around Hbm's Nuclear Tech Mod: Continuum.
 
