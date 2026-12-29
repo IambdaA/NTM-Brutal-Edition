@@ -1,0 +1,13 @@
+name = "HBM's Nuclear Tech Mod: Continuum - Aftershock"
+filename = "hbm-aftershock-neoforge-1.0-1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "a2508cffe54ac4468aac50761e9e69884d5a5107"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10283945
+project-id = 1872937

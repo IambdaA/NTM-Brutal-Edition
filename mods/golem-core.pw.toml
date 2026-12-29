@@ -1,0 +1,13 @@
+name = "Golem Core"
+filename = "golemcore-neoforge-1.0.9-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "724b44190787e0d025c186d1aaebe82c246b6317"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10534503
+project-id = 1719361

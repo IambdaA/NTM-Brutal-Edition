@@ -1,0 +1,13 @@
+name = "NoHotbarNeeded Modern"
+filename = "nohotbarneeded-neoforge-1.21.1-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "800a2686a0fdc5d770859c969291b5dd2089d2e6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10540902
+project-id = 1891194

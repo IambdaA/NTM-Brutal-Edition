@@ -1,0 +1,13 @@
+name = "FindIt Modern"
+filename = "findit-neoforge-1.21.1-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d25218d78b27ea09473ba300dff7432b133cf1a2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10540646
+project-id = 1891189

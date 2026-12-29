@@ -1,0 +1,13 @@
+name = "NTM Continuum Modpack"
+author = "IambdaA"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "936bdc9faca15bba13e0e19ee003f4c0df402244b390c610af93f9ff1f751d07"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

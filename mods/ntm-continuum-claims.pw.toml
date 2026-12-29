@@ -1,0 +1,13 @@
+name = "NTM: Continuum Claims"
+filename = "ntm-claims-1.0.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "33f4e7ae0577fc34537ea3a94b5f76b3af8b2168"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9624059
+project-id = 1806600

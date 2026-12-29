@@ -1,0 +1,13 @@
+name = "Mobs Info Modern"
+filename = "mobsinfo-neoforge-1.21.1-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c724cd63097032cb4c7cc8b3b874fc38d51f1024"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10585967
+project-id = 1891204

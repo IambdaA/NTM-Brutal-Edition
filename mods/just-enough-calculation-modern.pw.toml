@@ -1,0 +1,13 @@
+name = "Just Enough Calculation Modern"
+filename = "justenoughcalculation-neoforge-1.21.1-0.2.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "b398879473ec19ce208b91497dd0272365a85665"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10648999
+project-id = 1896139

@@ -1,0 +1,13 @@
+name = "Random NTM Continuum Additions"
+filename = "ntmadditions-0.5.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c718c6e6946e268150ea7fdbbec17aad4e51796b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10162525
+project-id = 1775642

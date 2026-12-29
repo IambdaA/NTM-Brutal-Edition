@@ -1,0 +1,13 @@
+name = "HBM Far View  -  Continuum compat"
+filename = "hbm-farview-0.3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "72564be6f5a96c60e0185f7d6748609fc31151db"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10169516
+project-id = 1812708

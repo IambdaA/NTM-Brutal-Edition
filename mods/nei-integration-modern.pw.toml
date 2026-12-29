@@ -1,0 +1,13 @@
+name = "NEI Integration Modern"
+filename = "neiintegration-neoforge-1.21.1-0.1.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "e7cc45e818e665ef32c230b5c6e41002c07361f7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10586106
+project-id = 1896136

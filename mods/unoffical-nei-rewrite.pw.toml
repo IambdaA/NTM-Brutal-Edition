@@ -1,0 +1,13 @@
+name = "Unoffical NEI rewrite"
+filename = "notenoughitems-neoforge-1.21.1-1.5.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "591cd4e88b5d5ac7e0c162df3e1b4f962431d925"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10617933
+project-id = 1763011

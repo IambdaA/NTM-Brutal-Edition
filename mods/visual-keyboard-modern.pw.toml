@@ -1,0 +1,13 @@
+name = "Visual Keyboard Modern"
+filename = "visualkeyboard-neoforge-1.21.1-0.1.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "5694a1236bfa921d7044daabc6622fedd6d0faa0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10572418
+project-id = 1896144

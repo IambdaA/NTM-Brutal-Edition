@@ -1,0 +1,13 @@
+name = "NEI Recipe Panels Modern"
+filename = "neirecipepanels-neoforge-1.21.1-0.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bbf9821dfba4f5203256f454c6dfeef1c8dcfc7f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10585861
+project-id = 1891202

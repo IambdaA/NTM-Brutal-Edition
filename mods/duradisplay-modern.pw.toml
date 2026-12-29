@@ -1,0 +1,13 @@
+name = "DuraDisplay Modern"
+filename = "duradisplay-neoforge-1.21.1-0.1.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "ffec6ac0ed044c1144ec62f8e3ee0f73bc447d1c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10561544
+project-id = 1891198
