@@ -21,11 +21,6 @@ hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
 
 [[files]]
-file = "mods/atlas-lib.pw.toml"
-hash = "59bc55bebcba73ae6027ac682298eeb9dae42a420944c005646a1a71e1c94ab8"
-metafile = true
-
-[[files]]
 file = "mods/building-gadgets.pw.toml"
 hash = "2ddd7b954c4a91910405e392b07f059c010dd092e9da096f381e925595ce741f"
 metafile = true
@@ -82,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "1ab3015569c9134e2a24ea65416eaa90df056dc19a228b8e5885ee95e23673b5"
+hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
@@ -341,11 +336,6 @@ hash = "6ddc9ee3b1bc5c38d34cb12373334a5c0b98d07e59c26d7e3410b0ae7da926fb"
 metafile = true
 
 [[files]]
-file = "mods/the-hordes.pw.toml"
-hash = "b2947b9feb3b9ab38c39989da5da5ebeb09e2d31becf486f7279543ad1a838f8"
-metafile = true
-
-[[files]]
 file = "mods/tough-as-nails.pw.toml"
 hash = "1c25d7a25fc3e95236a557b8411089695e9f0a728c4a7386db911057eebfa3b6"
 metafile = true
@@ -368,9 +358,4 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "62eaf7c193d20dbec89944f6e1401ce64a80d8d704830a988d24c1498d8316e2"
-metafile = true
-
-[[files]]
-file = "mods/zombies-break-and-build.pw.toml"
-hash = "248d0a5b6aaf33c0a97616a3412ef88facc62e766efcb9595b9f3c74093c24af"
 metafile = true
