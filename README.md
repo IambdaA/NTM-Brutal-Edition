@@ -19,6 +19,7 @@ This branch holds only the pack: links to the mods, settings, and a few mod file
 - [IntegratedNTWiki](https://github.com/Levviata/integratedntwiki) by Levviata, all rights reserved. Players get the unmodified file from its official GitHub release, as its modpack permission asks.
 - AE2 recipes from [Nuclear Tech New Horizons (NTNH)](https://github.com/NTNewHorizons) 2.16.0 by its contributors, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), adapted to Minecraft 1.21.1 in `mods/ntnh-ae2-recipes-0.1.0.jar`. That file is under the same licence: give credit, no commercial use, share changes the same way.
 - [Advanced Hitbox Framework](https://github.com/Warfactory-Official/Advanced-Hitbox-Framework) by Warfactory Official, MIT, built for this pack.
+- [SuperChunk](https://github.com/TheProKnightGamer/SuperChunk) by TheProKnightGamer, LGPL-3.0. This is a changed build, not the official file: one line is different, so that NTM's nukes don't crash the game. The change and its source are in `licences/superchunk-0.7.0-nuke-fix/`.
 - [Simple Trowel](https://www.curseforge.com/minecraft/mc-mods/simple-trowel) by HoshnoHikari, MIT, built from [its source](https://github.com/creamIcec/simple-trowel).
 
 ## Mod files in `mods/`
@@ -40,3 +41,4 @@ This branch holds only the pack: links to the mods, settings, and a few mod file
 | ntnh-ae2-recipes | CC BY-NC-SA 4.0 | see Credits |
 | radialmenu | MIT | [RadialMenu](https://github.com/RenovatioLudi/RadialMenu/tree/4c2100b) |
 | simple_trowel | MIT | see Credits |
+| superchunk (changed build) | LGPL-3.0 | [SuperChunk](https://github.com/TheProKnightGamer/SuperChunk/tree/1365c0f) plus the patch in `licences/`, see Credits |
