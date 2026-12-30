@@ -311,9 +311,8 @@ hash = "6ac3526951f73f981adca0948c49ca197cc65a313539c346c6ce43b4b49c694b"
 metafile = true
 
 [[files]]
-file = "mods/superchunk-extreme-chunk-generation.pw.toml"
-hash = "637f60561ddab33ad56da374961ba22f2a0e8ab3fae136e843bbcb052c112905"
-metafile = true
+file = "mods/superchunk-0.7.0-nuke-fix.jar"
+hash = "398c27671da747b49b3239c967b5f6ad0608f8092bac084fa457a087bd2c2c31"
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
