@@ -13,3 +13,7 @@ To install or auto-update it, point [packwiz-installer](https://packwiz.infra.li
 ## Changed mod file
 
 [SuperChunk](https://github.com/TheProKnightGamer/SuperChunk) by TheProKnightGamer, LGPL-3.0: `mods/superchunk-0.7.0-nuke-fix.jar` is a changed build, not the official file. One line is different, so that NTM's nukes don't crash the game. The licence, the change and the link to its exact source are in `licences/superchunk-0.7.0-nuke-fix/`.
+
+## Licence
+
+The pack files here are MIT, see `LICENSE`. That does not cover the mods or other third-party content: each keeps its own licence.
