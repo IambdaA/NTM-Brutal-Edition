@@ -42,3 +42,7 @@ This branch holds only the pack: links to the mods, settings, and a few mod file
 | radialmenu | MIT | [RadialMenu](https://github.com/RenovatioLudi/RadialMenu/tree/4c2100b) |
 | simple_trowel | MIT | see Credits |
 | superchunk (changed build) | LGPL-3.0 | [SuperChunk](https://github.com/TheProKnightGamer/SuperChunk/tree/1365c0f) plus the patch in `licences/`, see Credits |
+
+## Licence
+
+The pack files here are MIT, see `LICENSE`. That does not cover the mods or other third-party content: each keeps its own licence.
