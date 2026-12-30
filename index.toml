@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/mobsinfo.properties"
+hash = "8b12e146d698266a8c94f022f927a22a6b136badba0d5fa007b31142d0b1a6ae"
+
+[[files]]
 file = "mods/alltheleaks.pw.toml"
 hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
@@ -241,6 +245,10 @@ hash = "9e076f74ad2560f9234a07301a43a930d167a17aa1e2af0d7beee4a48208f7e9"
 metafile = true
 
 [[files]]
+file = "mods/ntmadditions-0.5.1.1-radiation-fix.jar"
+hash = "16ec22bb813560cbeecbe22960596e0fe6f26d536f62f243c749c6c0477d4204"
+
+[[files]]
 file = "mods/papyrus-config-lib.pw.toml"
 hash = "ce2ed6c6ca92ff17bab4f563281bd00502e7b8a4f55cacf8642b63bef961d06e"
 metafile = true
@@ -248,11 +256,6 @@ metafile = true
 [[files]]
 file = "mods/patchouli.pw.toml"
 hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
-metafile = true
-
-[[files]]
-file = "mods/random-ntm-continuum-additions.pw.toml"
-hash = "47d75afea1cb02a131dabf1223b64141dbbeabfe6563ac1dd21a1bff406cc915"
 metafile = true
 
 [[files]]
