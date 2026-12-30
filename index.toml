@@ -17,6 +17,10 @@ file = "config/immersive_paintings/common_config.toml"
 hash = "0f0ed144b3935b7fd220403b4f09db1672981f185633c5b96eec361070247b7b"
 
 [[files]]
+file = "config/mobsinfo.properties"
+hash = "8b12e146d698266a8c94f022f927a22a6b136badba0d5fa007b31142d0b1a6ae"
+
+[[files]]
 file = "config/neiplanner-settings.properties"
 hash = "e52b90ebb576a01c73fb94ffda2566d35d535424332ac9c96767ca67f3797958"
 preserve = true
@@ -465,6 +469,10 @@ hash = "9e076f74ad2560f9234a07301a43a930d167a17aa1e2af0d7beee4a48208f7e9"
 metafile = true
 
 [[files]]
+file = "mods/ntmadditions-0.5.1.1-radiation-fix.jar"
+hash = "16ec22bb813560cbeecbe22960596e0fe6f26d536f62f243c749c6c0477d4204"
+
+[[files]]
 file = "mods/ntmbrutal-recipes-0.1.0.jar"
 hash = "f369a83fb67d25d0a278aca02ca501db8fee2ebb36057d1fdadff6c143b4a23f"
 
@@ -524,11 +532,6 @@ metafile = true
 [[files]]
 file = "mods/radialmenu-neoforge-1.21.1-0.1.1.jar"
 hash = "cf621fd07f1dfa16bba5a22415ee95adf31ce82b23bccb33f62c7aa3d217b772"
-
-[[files]]
-file = "mods/random-ntm-continuum-additions.pw.toml"
-hash = "47d75afea1cb02a131dabf1223b64141dbbeabfe6563ac1dd21a1bff406cc915"
-metafile = true
 
 [[files]]
 file = "mods/rechiseled.pw.toml"

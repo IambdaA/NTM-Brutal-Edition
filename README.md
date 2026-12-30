@@ -20,6 +20,7 @@ This branch holds only the pack: links to the mods, settings, and a few mod file
 - AE2 recipes from [Nuclear Tech New Horizons (NTNH)](https://github.com/NTNewHorizons) 2.16.0 by its contributors, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), adapted to Minecraft 1.21.1 in `mods/ntnh-ae2-recipes-0.1.0.jar`. That file is under the same licence: give credit, no commercial use, share changes the same way.
 - [Advanced Hitbox Framework](https://github.com/Warfactory-Official/Advanced-Hitbox-Framework) by Warfactory Official, MIT, built for this pack.
 - [SuperChunk](https://github.com/TheProKnightGamer/SuperChunk) by TheProKnightGamer, LGPL-3.0. This is a changed build, not the official file: one line is different, so that NTM's nukes don't crash the game. The change and its source are in `licences/superchunk-0.7.0-nuke-fix/`.
+- [Random NTM Continuum Additions](https://github.com/JacyKu/ntm-additions) by jkitter and deepacat, MIT. This is a changed build, not the official file: one class that breaks radiation in NTM Continuum 1.0.9 is taken out. The change is in `licences/ntmadditions-0.5.1.1-radiation-fix/`.
 - [Simple Trowel](https://www.curseforge.com/minecraft/mc-mods/simple-trowel) by HoshnoHikari, MIT, built from [its source](https://github.com/creamIcec/simple-trowel).
 
 ## Mod files in `mods/`
@@ -38,6 +39,7 @@ This branch holds only the pack: links to the mods, settings, and a few mod file
 | mishmash | LGPL-3.0 | [Mishmash](https://github.com/RenovatioLudi/Mishmash/tree/cd89c2e) |
 | neikit | MIT | [NEI-Kit](https://github.com/RenovatioLudi/NEI-Kit/tree/5fab07d) |
 | neiplanner | MIT | [NEI-Planner](https://github.com/RenovatioLudi/NEI-Planner/tree/88e1b71) |
+| ntmadditions (changed build) | MIT | [ntm-additions](https://github.com/JacyKu/ntm-additions/tree/fda196228bfb9260254588c7dbecea49767c4450) plus the patch in `licences/`, see Credits |
 | ntnh-ae2-recipes | CC BY-NC-SA 4.0 | see Credits |
 | radialmenu | MIT | [RadialMenu](https://github.com/RenovatioLudi/RadialMenu/tree/4c2100b) |
 | simple_trowel | MIT | see Credits |
