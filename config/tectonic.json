@@ -1,0 +1,9 @@
+{
+  "minor_version": 1,
+  "general": {
+    "mod_enabled": true
+  },
+  "continents": {
+    "flat_terrain_skew": -0.4
+  }
+}

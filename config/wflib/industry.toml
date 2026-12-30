@@ -1,0 +1,2 @@
+machines = ["hbm:machine_diesel=30", "hbm:machine_wood_burner=10", "hbm:machine_combustion_engine=45", "hbm:machine_turbine_gas=60", "hbm:machine_turbofan=60", "hbm:machine_refinery=60", "hbm:machine_coker=40", "hbm:machine_pyrooven=30", "hbm:machine_rotary_furnace=20", "hbm:machine_arc_furnace=30", "hbm:machine_furnace_combination=15", "hbm:furnace_iron=5", "hbm:furnace_steel=10", "hbm:heater_firebox=10", "hbm:heater_oven=10", "hbm:heater_oilburner=20", "hbm:machine_crucible=10", "minecraft:furnace=1", "minecraft:blast_furnace=2"]
+regionCellChunks = 4

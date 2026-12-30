@@ -1,0 +1,8 @@
+name = "IntegratedNTWiki"
+filename = "integratedntwiki-neoforge-1.21.1-1.2.0-b915613.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Levviata/integratedntwiki/releases/download/1.2/integratedntwiki-neoforge-1.21.1-1.2.0-b915613.jar"
+hash-format = "sha256"
+hash = "7024fc119527324886da408b90c9e00c4e9655d5e3008b7f134a4fa210376d50"

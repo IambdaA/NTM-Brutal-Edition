@@ -1,0 +1,8 @@
+name = "WFLib"
+filename = "wflib-1.8.63.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Warfactory-Official/WfLib/releases/download/v1.8.63/wflib-1.8.63.jar"
+hash-format = "sha256"
+hash = "3e81492052916f21795ffdc4469aeaf0ccb4424296e4167c5bb09e6b6f037b7f"

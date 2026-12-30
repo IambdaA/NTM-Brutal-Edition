@@ -1,0 +1,9 @@
+# Shine (or the game itself) draws rain and snow; Pretty Rain keeps its sandstorms, shrubs and ground fog.
+doRainParticles = false
+doSnowParticles = false
+doSplashParticles = false
+doRippleParticles = false
+doStreakParticles = false
+doSmokeParticles = false
+renderVanillaWeather = true
+tickVanillaWeather = true

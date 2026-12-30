@@ -1,0 +1,8 @@
+name = "Simply Light"
+filename = "simplylight-1.5.3+1.21.1-b4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Flanks255/simplylight/releases/download/v1.5.3/simplylight-1.5.3%2B1.21.1-b4.jar"
+hash-format = "sha1"
+hash = "d85bfed3824cb66d258acf11c73edaf11d583223"

@@ -1,0 +1,10 @@
+[colonies]
+	aggressionPerPressure = 0.0002
+	growthPerSecond = 0.01
+	evolutionTimeFactor = 7.0E-6
+	evolutionPressureFactor = 3.0E-9
+	frontierDistance = 8000
+	fullStrengthDistance = 8000
+
+[glyphids]
+	extendedTargeting = true

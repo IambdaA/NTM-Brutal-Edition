@@ -1,0 +1,17 @@
+{
+	teleportation: {
+		back: { enabled: false }
+		home: { cooldown: 1800 }
+		playerspawn: { enabled: false }
+		rtp: { cooldown: 600, dimension_whitelist: ["minecraft:overworld"] }
+		spawn: { enabled: false }
+		tpa: { cooldown: 300 }
+	}
+	misc: {
+		anvil: { enabled: false }
+		crafting: { enabled: false }
+		enderchest: { enabled: false }
+		smithing: { enabled: false }
+		stonecutter: { enabled: false }
+	}
+}

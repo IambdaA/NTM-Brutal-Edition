@@ -1,0 +1,13 @@
+name = "TaskNH Modern"
+filename = "tasknh-neoforge-1.21.1-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "399f41ffe849d881150e5280d6729327baebf66e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10728738
+project-id = 1899405

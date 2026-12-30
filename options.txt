@@ -1,0 +1,12 @@
+version:3955
+key_key.radialmenu.open:key.keyboard.grave.accent
+key_key.neiplanner.minimap:key.keyboard.backslash
+key_key.neiplanner.ar:key.keyboard.semicolon
+key_key.simpleradio.use_handheld:key.keyboard.caps.lock
+key_key.mute_microphone:key.keyboard.comma
+key_key.voice_chat:key.keyboard.period
+key_key.disable_voice_chat:key.keyboard.unknown
+key_key.voice_chat_group:key.keyboard.unknown
+key_key.hide_icons:key.keyboard.unknown
+key_key.toolbelt.open:key.keyboard.x
+key_key.toolbelt.slot:key.keyboard.unknown

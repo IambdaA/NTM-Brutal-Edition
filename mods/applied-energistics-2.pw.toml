@@ -1,0 +1,8 @@
+name = "Applied Energistics 2"
+filename = "appliedenergistics2-19.2.20.jar"
+side = "both"
+
+[download]
+url = "https://github.com/AppliedEnergistics/Applied-Energistics-2/releases/download/neoforge%2Fv19.2.20/appliedenergistics2-19.2.20.jar"
+hash-format = "sha256"
+hash = "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
