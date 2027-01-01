@@ -10,7 +10,7 @@ hash = "ae0ab254b399da178000aa9013c6abd06a79a4961762e63432791c3224e2f04e"
 
 [[files]]
 file = "README.md"
-hash = "afcfb4a3272f739393094819e991883c84875d38cda9d82466cce5b4347ec1e8"
+hash = "f64bc6ab70cc9b4cfb2946a5362c72b138f7da442a6476fa86b324e8f64f473f"
 
 [[files]]
 file = "config/DistantHorizons.toml"
@@ -436,8 +436,9 @@ hash = "a77e3aba9a5764b9344173bc88d943869ef7e64d3fc30d3c606db6ba57c5ec5c"
 metafile = true
 
 [[files]]
-file = "mods/cupboard-1.21.1-4.2.jar"
-hash = "5162922647fe07c7b9f446870915b57ddd0ae9dcf56b243611130fea30f2f77a"
+file = "mods/cupboard.pw.toml"
+hash = "b3f22835a88837e84d2a37277a17c4e4078780bd06763947a8efd1b461da7199"
+metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
@@ -449,8 +450,9 @@ file = "mods/darkness-1.2.1.jar"
 hash = "d45f9ea7af9e416e51320053a56b3b6124d656867b330c80f7e0864c1fea7286"
 
 [[files]]
-file = "mods/dimension-leak-fix-mc1.21.1-neoforge-1.0.4.jar"
-hash = "47449a43423b53829b611d58101786d10efeb2c455066acc8de85525eaee924d"
+file = "mods/dimension-leak-fix.pw.toml"
+hash = "7d311567a1f0ba8f87ddce8d76a936b851f868b70f38fc47308f75df43d7a5d7"
+metafile = true
 
 [[files]]
 file = "mods/distant-horizons.pw.toml"
@@ -493,8 +495,9 @@ hash = "5dd0f303441bf5a1e48816159cea9ee054351e4295b8d5a85429ef224b7502e2"
 metafile = true
 
 [[files]]
-file = "mods/fastasyncworldsave-1.21.1-2.7.jar"
-hash = "c4e97ef52f7988a6350d19a60d1b99691ba9bcd033ef142b8038af91c24b4f56"
+file = "mods/fast-async-world-save-forge-fabric.pw.toml"
+hash = "7625e9776bf2461bad401269ce41d030d5aaab41ff1fa4751ed329b85454611a"
+metafile = true
 
 [[files]]
 file = "mods/ferritecore.pw.toml"

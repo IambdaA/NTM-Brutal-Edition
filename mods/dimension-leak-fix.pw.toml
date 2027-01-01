@@ -1,0 +1,13 @@
+name = "Dimension Leak Fix"
+filename = "dimension-leak-fix-mc1.21.1-neoforge-1.0.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nT8BgIrU/versions/4jo62auS/dimension-leak-fix-mc1.21.1-neoforge-1.0.4.jar"
+hash-format = "sha1"
+hash = "36344d9c36c39c6d1e2245871a0ecd78705a0278"
+
+[update]
+[update.modrinth]
+mod-id = "nT8BgIrU"
+version = "4jo62auS"
