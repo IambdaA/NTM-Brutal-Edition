@@ -41,8 +41,16 @@ file = "config/immersive_paintings/common_config.toml"
 hash = "0f0ed144b3935b7fd220403b4f09db1672981f185633c5b96eec361070247b7b"
 
 [[files]]
+file = "config/ingameinfoxml.cfg"
+hash = "3f0b48d09de8386ec0278e2ec256a028cf03942f8d945b6d802cb65b4de8a12d"
+
+[[files]]
 file = "config/iris.properties"
 hash = "423805fa15a8bc2f68f0d69767314b70ebdf818ef1de537892d1b9b3f2b54865"
+
+[[files]]
+file = "config/mishmash.properties"
+hash = "3ef18f8380584a32fda177d7e229b2170dcc656da9a551f9d2e8abb5b3a8b098"
 
 [[files]]
 file = "config/mobsinfo.properties"
