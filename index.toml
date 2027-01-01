@@ -286,6 +286,14 @@ hash = "e5a83bbfe02bb1587cf23a11d8c95726f5c788d7a2776b6ef022c1ec4691a064"
 metafile = true
 
 [[files]]
+file = "mods/ColdSweat-2.4.5.jar"
+hash = "94998dcaa29fe02ef1c610b775c0134ecece4249271773af216be6c8ff0c0f17"
+
+[[files]]
+file = "mods/ThirstWasTaken2-1.13.0+1.21.1-neoforge.jar"
+hash = "ba7b4e0efb021a522ebdb3624e2f47b42fe58fbd063ca66e0fd95fa042c24e75"
+
+[[files]]
 file = "mods/ae2qol-neoforge-1.21.1-0.1.1.jar"
 hash = "74d16085dd1d95ac41f7a6f0d9bd3d8cfe5e566e2c11802781b0a125096af5ed"
 
@@ -399,14 +407,30 @@ hash = "9d6211af651095fc4be088a228f02973a028437b4b19c1483753e4fd4cf044d7"
 metafile = true
 
 [[files]]
+file = "mods/create-1.21.1-6.0.10.jar"
+hash = "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+
+[[files]]
 file = "mods/creativecore.pw.toml"
 hash = "a77e3aba9a5764b9344173bc88d943869ef7e64d3fc30d3c606db6ba57c5ec5c"
 metafile = true
 
 [[files]]
+file = "mods/cupboard-1.21.1-4.2.jar"
+hash = "5162922647fe07c7b9f446870915b57ddd0ae9dcf56b243611130fea30f2f77a"
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
+
+[[files]]
+file = "mods/darkness-1.2.1.jar"
+hash = "d45f9ea7af9e416e51320053a56b3b6124d656867b330c80f7e0864c1fea7286"
+
+[[files]]
+file = "mods/dimension-leak-fix-mc1.21.1-neoforge-1.0.4.jar"
+hash = "47449a43423b53829b611d58101786d10efeb2c455066acc8de85525eaee924d"
 
 [[files]]
 file = "mods/distant-horizons.pw.toml"
@@ -447,6 +471,10 @@ metafile = true
 file = "mods/fallingtree.pw.toml"
 hash = "5dd0f303441bf5a1e48816159cea9ee054351e4295b8d5a85429ef224b7502e2"
 metafile = true
+
+[[files]]
+file = "mods/fastasyncworldsave-1.21.1-2.7.jar"
+hash = "c4e97ef52f7988a6350d19a60d1b99691ba9bcd033ef142b8038af91c24b4f56"
 
 [[files]]
 file = "mods/ferritecore.pw.toml"
@@ -694,17 +722,20 @@ hash = "9a2edb477c4a0b851dd3f6a4c383e5f2c544f1f33c213d2b453929b45f2ff320"
 metafile = true
 
 [[files]]
-file = "mods/ntm-thermalize.pw.toml"
-hash = "9e076f74ad2560f9234a07301a43a930d167a17aa1e2af0d7beee4a48208f7e9"
-metafile = true
-
-[[files]]
 file = "mods/ntmadditions-0.5.1.1-radiation-fix.jar"
 hash = "16ec22bb813560cbeecbe22960596e0fe6f26d536f62f243c749c6c0477d4204"
 
 [[files]]
 file = "mods/ntmbrutal-recipes-0.1.0.jar"
 hash = "f369a83fb67d25d0a278aca02ca501db8fee2ebb36057d1fdadff6c143b4a23f"
+
+[[files]]
+file = "mods/ntmpresets-neoforge-1.21.1-0.1.0.jar"
+hash = "8c3095ecdef8e4e005b347d4737c50aa758771d8640314d880741e1a2b60ac5d"
+
+[[files]]
+file = "mods/ntmthermalize-neoforge-1.1.0+1.21.1.jar"
+hash = "487c42fc33ee1b69e690d7b73c85ca49414d80ffc0d5bcb3d6b5b26c6658144f"
 
 [[files]]
 file = "mods/ntnh-ae2-recipes-0.1.0.jar"
@@ -762,6 +793,10 @@ metafile = true
 [[files]]
 file = "mods/radialmenu-neoforge-1.21.1-0.1.1.jar"
 hash = "cf621fd07f1dfa16bba5a22415ee95adf31ce82b23bccb33f62c7aa3d217b772"
+
+[[files]]
+file = "mods/railwaysuntold-1.21.1-neoforge-1.2.4.2.jar"
+hash = "3b0a4a6044341a2b85229027e0dd814664664b440389f05633527158bc84d7dd"
 
 [[files]]
 file = "mods/rechiseled.pw.toml"
@@ -887,11 +922,6 @@ hash = "6e858314972147e4748f68e5ad8feb7039bfd8a885b952f9c3bf8d3a845e8dc9"
 metafile = true
 
 [[files]]
-file = "mods/tough-as-nails.pw.toml"
-hash = "1c25d7a25fc3e95236a557b8411089695e9f0a728c4a7386db911057eebfa3b6"
-metafile = true
-
-[[files]]
 file = "mods/txnilib.pw.toml"
 hash = "85e8b5d6cfa68373079c32f39491cfedcfec88291efa704b3e492c9e8c8d4cb9"
 metafile = true
@@ -907,9 +937,17 @@ hash = "67f953d88927705421dbcc67c998fe38e8f783e7d2cce13ba0fdd021dcdd347c"
 metafile = true
 
 [[files]]
+file = "mods/wfchat-0.1.0+1.21.1-neoforge.jar"
+hash = "76501de2c094f617847456ab31c95f7b5b261ea59c5ad814324d16e83e20cf18"
+
+[[files]]
 file = "mods/wflib.pw.toml"
 hash = "4719f9d0f7b2bd07fced04145d9f0ecfe3b1ca0474dd39fa78a94363b6f5a6f8"
 metafile = true
+
+[[files]]
+file = "mods/wfweight-1.21.1-NeoForge-1.3.0.jar"
+hash = "eca18ac98460739f1fa923ff7fe286f12efb2af4c8b355acc0d08d7a56f410d1"
 
 [[files]]
 file = "mods/what-are-they-up-to.pw.toml"
@@ -942,11 +980,19 @@ hash = "369e2085ee634f79992e9e8d03bf16d436e6f3069e71f7124c9fdb371e15d1c0"
 
 [[files]]
 file = "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt"
-hash = "3248da3c50d2543c9dcfda93f48bbf72fa6441f09f16ff6a982ff0f0a1f8998b"
+hash = "10cfa6f35b183c405ac8154d7d41598fae059093b7ec3307a140376e31c8360a"
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
-hash = "60cf5c8677e2533771c84715448e4b0ef0eda4583062454097d4313c1cc9b82b"
+hash = "155449abd8ffd2e779ed02ee3ef72d010d5e04074908602d8f73f7b54a0765ca"
+
+[[files]]
+file = "shaderpacks/MakeUp-UltraFast-9.6c.zip"
+hash = "b1b83cf7a1f9ee2634c7b33da49417375fae14007bd6dd47cc51c0dae8ca23cd"
+
+[[files]]
+file = "shaderpacks/MakeUp-UltraFast-9.6c.zip.txt"
+hash = "9abfa9e79daf989cbf0d80826d8aa7db455dc7844ac96dd3d55c1799dd53e38a"
 
 [[files]]
 file = "shaderpacks/bliss-shader.pw.toml"
@@ -970,4 +1016,4 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/photon_v1.4.zip.txt"
-hash = "e9486fed8559d333ee19396ece8f659dd4db5428ada771704ec48606783c6444"
+hash = "1c8736066b02012f8633f4e142c902f5243c2717001a71ffe61b9d572cb6b4a7"
