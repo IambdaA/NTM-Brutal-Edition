@@ -770,6 +770,10 @@ file = "mods/ntmpresets-neoforge-1.21.1-0.1.0.jar"
 hash = "5b967ef859ce2421a16eb4656c013c844559a681f6dc6dd9c4d0190b991435e0"
 
 [[files]]
+file = "mods/ntmsubtleqol-neoforge-1.21.1-0.2.2.jar"
+hash = "cdcb8939483c9f793578f23cd8519862bc56c10cd7d43237114fea61063246b0"
+
+[[files]]
 file = "mods/ntmthermalize-neoforge-1.1.0+1.21.1.jar"
 hash = "2148a48deb0437be0d277e94bea52f0cebd8ba8fa2e253e551db1a63b8263073"
 
