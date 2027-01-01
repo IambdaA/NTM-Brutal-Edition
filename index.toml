@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "32c0e97783b7d82f558972b6ab33a0d8338455985a5fa2ea4ff7f3cd6296c241"
+hash = "fb77eaa0e4fc35df489a74ddcf28c09506b6d31c3ec80a76229f9dc59c5a9c0b"
 
 [[files]]
 file = "LICENSE"
@@ -788,8 +788,8 @@ file = "mods/ntmthermalize-neoforge-1.1.0+1.21.1.jar"
 hash = "2148a48deb0437be0d277e94bea52f0cebd8ba8fa2e253e551db1a63b8263073"
 
 [[files]]
-file = "mods/ntmtinkering-neoforge-1.21.1-0.1.2.jar"
-hash = "9c1d1d47a3adb7a69c40a6ad50a24d520025245435ade392fb1f67983df6ef48"
+file = "mods/ntmtinkering-neoforge-1.21.1-0.2.0.jar"
+hash = "3cf50c6bd3b9c6fb4e62886a8150fd616421ad02e2b4f977c4589d943b5176ab"
 
 [[files]]
 file = "mods/ntnh-ae2-recipes-0.1.0.jar"

@@ -5,7 +5,7 @@
 ### Added
 - **Rendering & shaders:** Replaced Shine with Iris and Colorwheel, added tuned shader presets (Photon Medium default; Bliss, BSL, Complementary Unbound, and MakeUp UltraFast), and added True Darkness.
 - **Survival & realism:** Added Cold Sweat, Thirst Was Taken 2, Warfactory Medical (`WFMedical`), WF Chat, and Warfactory: Ultimate Weight.
-- **NTM integrations:** Added **NTM: Subtle QoL** `0.2.2` (renamed from NTM: Convenience Continuum, GPL-3.0 modified fork of NTM: Convenience), **NTM: Fit For Production** `0.3.0`, modified **NTM: Thermalize** `1.1.0` with Cold Sweat and PDA support, and **Modern Foundry** + **Hilt** with **NTM: Tinkering** `0.1.0` (22 NTM materials, 21 molten fluids, 12 NTM smeltery fuels, crucible alloys, traits, and Polonium/White Phosphorus weapon modifiers adapted from NTNH).
+- **NTM integrations:** Added **NTM: Subtle QoL** `0.2.2` (renamed from NTM: Convenience Continuum, GPL-3.0 modified fork of NTM: Convenience), **NTM: Fit For Production** `0.3.0`, modified **NTM: Thermalize** `1.1.0` with Cold Sweat and PDA support, and **Modern Foundry** + **Hilt** with **NTM: Tinkering** `0.2.0` (22 NTM materials, 22 molten fluids including molten fireclay, 11 NTM smeltery fuels, crucible alloys, traits including garbled Dineutronium names, 5 NTM harvest abilities, and Polonium/White Phosphorus weapon modifiers adapted from NTNH).
 - **World & transport:** Added Create and Railways Untold (with Starlight sky light compatibility fix).
 - **Performance:** Added Krypton FNP, AsyncParticles, and Gnetum.
 - **PDA & UI:** Added starter soulbound PDA with PDA-only Xaero world map, integrated FTB Chunks claims app, and machine/climate apps via `ntmpdarules`. Added `ntmpresets` for client graphics presets and UI fixes.
