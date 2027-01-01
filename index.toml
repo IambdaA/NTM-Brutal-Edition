@@ -746,6 +746,10 @@ file = "mods/ntmbrutal-recipes-0.1.0.jar"
 hash = "f369a83fb67d25d0a278aca02ca501db8fee2ebb36057d1fdadff6c143b4a23f"
 
 [[files]]
+file = "mods/ntmpdarules-neoforge-1.21.1-0.1.0.jar"
+hash = "3ace7d69bfe7f65c2fb7982c11532156b3296b41a31ab3e4e8baa37f2d888624"
+
+[[files]]
 file = "mods/ntmpresets-neoforge-1.21.1-0.1.0.jar"
 hash = "8c3095ecdef8e4e005b347d4737c50aa758771d8640314d880741e1a2b60ac5d"
 
