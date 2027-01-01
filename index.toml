@@ -106,7 +106,7 @@ hash = "c6730ce1040448fcb5c4e62bb2316730bbe2697f3ef1220464fbbb1b9a2a66d5"
 
 [[files]]
 file = "config/wflib/systems.toml"
-hash = "24ef28974c933131d2defa37ed39f804a3f38f26be499bcf4332415d05feda7c"
+hash = "1a92c876c8e0a32e1297642f0f5836330e0364c4eb8bb975f9bf3360471bb6b6"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"

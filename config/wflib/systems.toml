@@ -1,3 +1,4 @@
 [systems]
 	hazard = false
 	radiation = false
+	artifact = true
