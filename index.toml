@@ -487,6 +487,10 @@ hash = "1c126ba8b0777d7e0b9cfbd924cd1775e682cdf56c7c38cbe0fdb645ae886cf0"
 metafile = true
 
 [[files]]
+file = "mods/fitforproduction-neoforge-1.21.1-0.3.0.jar"
+hash = "3e34a4251aac965519de75aaca75049c4b9e9c543712938a9b1ffba307a86b99"
+
+[[files]]
 file = "mods/flerovium.pw.toml"
 hash = "f6c20539be39379dcc895761b8b37aad001468a573844f03516d76d50033e724"
 metafile = true
@@ -735,7 +739,7 @@ hash = "8c3095ecdef8e4e005b347d4737c50aa758771d8640314d880741e1a2b60ac5d"
 
 [[files]]
 file = "mods/ntmthermalize-neoforge-1.1.0+1.21.1.jar"
-hash = "487c42fc33ee1b69e690d7b73c85ca49414d80ffc0d5bcb3d6b5b26c6658144f"
+hash = "2148a48deb0437be0d277e94bea52f0cebd8ba8fa2e253e551db1a63b8263073"
 
 [[files]]
 file = "mods/ntnh-ae2-recipes-0.1.0.jar"
@@ -780,10 +784,6 @@ metafile = true
 file = "mods/pretty-rain.pw.toml"
 hash = "f7dbec18107db718fa6418654a3c0612a4c3843cb3a71b86c7ec816b519db41b"
 metafile = true
-
-[[files]]
-file = "mods/properfactories-neoforge-1.21.1-0.1.0.jar"
-hash = "2c1c5211474ecf9b17d103673ca24d777d1c26c717ff53e555cb348ea04d98ae"
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
