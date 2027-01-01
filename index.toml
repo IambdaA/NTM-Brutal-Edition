@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "c5d3b90aa59d2054498355664e9e4eda277d578eff6d408242b382fc0ed3ccdc"
+hash = "32c0e97783b7d82f558972b6ab33a0d8338455985a5fa2ea4ff7f3cd6296c241"
 
 [[files]]
 file = "LICENSE"
@@ -10,7 +10,7 @@ hash = "ae0ab254b399da178000aa9013c6abd06a79a4961762e63432791c3224e2f04e"
 
 [[files]]
 file = "README.md"
-hash = "4624c3208415a75085f7c24bb7855fea29c99b2c6be20654a264d29aac278426"
+hash = "3ea44640aae83103fb1b60555bf6097940bd452b619a117624851f9da053d38d"
 
 [[files]]
 file = "config/DistantHorizons.toml"
@@ -599,6 +599,11 @@ hash = "deaad63181cccf4515ac7c2fb12843d31a52d1e62a830ae0d0b2cd91b9bdde93"
 metafile = true
 
 [[files]]
+file = "mods/hilt.pw.toml"
+hash = "6d885c0c35b9caa7b57a7687e9c86d7b7c687361c447faa7cf96a72a3a6c8072"
+metafile = true
+
+[[files]]
 file = "mods/holoinventory-neoforge-1.21.1-0.1.1.jar"
 hash = "ae7c5d26240aed7b015cdc6c8cf2d8561de57a744d66e51239a8c65ccf60f699"
 
@@ -696,6 +701,11 @@ hash = "b9b5d138ecb28c273109c12c50d19c6952c395036fa404c7aac34e6f430c7683"
 metafile = true
 
 [[files]]
+file = "mods/modern-foundry.pw.toml"
+hash = "cb9244007225327de5ba5915b6db660eafe7c6de3221b129c60bbee3de30b7c8"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "09d2df7835c5bc70fc22bb14644d45f61af6438957289a0216fd3e1deb9f911a"
 metafile = true
@@ -776,6 +786,10 @@ hash = "cdcb8939483c9f793578f23cd8519862bc56c10cd7d43237114fea61063246b0"
 [[files]]
 file = "mods/ntmthermalize-neoforge-1.1.0+1.21.1.jar"
 hash = "2148a48deb0437be0d277e94bea52f0cebd8ba8fa2e253e551db1a63b8263073"
+
+[[files]]
+file = "mods/ntmtinkering-neoforge-1.21.1-0.1.0.jar"
+hash = "fc3abd51056c4a24478106842d55914dfd08cd5a765516709392053dfd079d79"
 
 [[files]]
 file = "mods/ntnh-ae2-recipes-0.1.0.jar"

@@ -18,7 +18,7 @@ Start a new world with it. NTM: Space changes the ores in the ground, so older w
 - Warfactory Medical (`WFMedical`), WF Chat, and Warfactory: Ultimate Weight.
 - Create and Railways Untold.
 - A starter soulbound PDA with integrated map, claims, machine, and climate apps.
-- NTM: Subtle QoL and NTM: Fit For Production.
+- NTM: Subtle QoL, NTM: Fit For Production, and Modern Foundry (Tinkers' Construct 1.21.1) with **NTM: Tinkering**.
 
 This branch holds only the pack: links to the mods, settings, and a few mod files whose licence allows passing them on. All other mods are downloaded from their own pages on CurseForge, Modrinth and GitHub. Each mod keeps its own licence. The licences and notices of the files in `mods/` are in `licences/`.
 
@@ -34,6 +34,7 @@ This branch holds only the pack: links to the mods, settings, and a few mod file
 - [NTM: Subtle QoL](https://github.com/IambdaA/NTM-Subtle-QoL), GPL-3.0. A modified version based on [NTM: Convenience](https://github.com/G-C-Royal-Atomics/NTM-Convenience) by Pelmen2223 and nucleargrandfather (ɴᴜᴄʟᴇᴀʀ ɢʀᴀɴᴅꜰᴀᴛʜᴇʀ), rewritten for NTM: Continuum. Not an official G-C-Royal-Atomics release.
 - [NTM: Thermalize](https://github.com/IambdaA/NTM-Thermalize), LGPL-3.0-only. Modified fork of [twister716/NTM-Thermalize](https://github.com/twister716/NTM-Thermalize) by Twister716 with Cold Sweat and PDA integration added for this pack.
 - [NTM: Fit For Production](https://github.com/IambdaA/NTM-Fit-For-Production), MIT.
+- [NTM: Tinkering](https://github.com/IambdaA/NTM-Tinkering), GPL-3.0. Adapted from the Tinkers' Construct integration in [NTNewHorizons/Hbm-s-Nuclear-Tech-GIT](https://github.com/NTNewHorizons/Hbm-s-Nuclear-Tech-GIT) (PRs #88 and #97, GPL-3.0).
 
 ## Mod files in `mods/`
 
@@ -57,6 +58,7 @@ This branch holds only the pack: links to the mods, settings, and a few mod file
 | ntmpresets | MIT | [ntm-presets](https://github.com/IambdaA/ntm-presets) |
 | ntmsubtleqol | GPL-3.0 | [NTM-Subtle-QoL](https://github.com/IambdaA/NTM-Subtle-QoL), see Credits |
 | ntmthermalize (changed build) | LGPL-3.0-only | [NTM-Thermalize](https://github.com/IambdaA/NTM-Thermalize), see Credits |
+| ntmtinkering | GPL-3.0 | [NTM-Tinkering](https://github.com/IambdaA/NTM-Tinkering), see Credits |
 | ntnh-ae2-recipes | CC BY-NC-SA 4.0 | see Credits |
 | radialmenu | MIT | [RadialMenu](https://github.com/RenovatioLudi/RadialMenu/tree/4c2100b) |
 | simple_trowel | MIT | see Credits |
