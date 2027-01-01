@@ -758,8 +758,8 @@ file = "mods/ntmadditions-0.5.1.1-radiation-fix.jar"
 hash = "16ec22bb813560cbeecbe22960596e0fe6f26d536f62f243c749c6c0477d4204"
 
 [[files]]
-file = "mods/ntmbrutal-recipes-0.1.0.jar"
-hash = "f369a83fb67d25d0a278aca02ca501db8fee2ebb36057d1fdadff6c143b4a23f"
+file = "mods/ntmbrutal-recipes-0.2.0.jar"
+hash = "039ea59fc6ad7dbf97929e09f91d02a6c5f6ea48a8852bd292abd2256d562089"
 
 [[files]]
 file = "mods/ntmpdarules-neoforge-1.21.1-0.1.0.jar"
