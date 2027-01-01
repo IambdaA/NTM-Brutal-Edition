@@ -1,0 +1,8 @@
+name = "WF Chat"
+filename = "wfchat-0.1.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Warfactory-Official/WF-Chat/releases/download/v0.1.0/wfchat-0.1.0%2B1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "76501de2c094f617847456ab31c95f7b5b261ea59c5ad814324d16e83e20cf18"

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "66c517521152132f00bc57a92b3ed909c6f82d6bde4306f5a449f0617e598183"
+hash = "c5d3b90aa59d2054498355664e9e4eda277d578eff6d408242b382fc0ed3ccdc"
 
 [[files]]
 file = "LICENSE"
@@ -10,7 +10,7 @@ hash = "ae0ab254b399da178000aa9013c6abd06a79a4961762e63432791c3224e2f04e"
 
 [[files]]
 file = "README.md"
-hash = "f64bc6ab70cc9b4cfb2946a5362c72b138f7da442a6476fa86b324e8f64f473f"
+hash = "4624c3208415a75085f7c24bb7855fea29c99b2c6be20654a264d29aac278426"
 
 [[files]]
 file = "config/DistantHorizons.toml"
@@ -302,18 +302,6 @@ hash = "e5a83bbfe02bb1587cf23a11d8c95726f5c788d7a2776b6ef022c1ec4691a064"
 metafile = true
 
 [[files]]
-file = "mods/AsyncParticles-21.1.4.14+1.21.1.jar"
-hash = "f5a113296288f3e9b04726f1e4ee0bce82f6dde22db216d9a511e85f501fed56"
-
-[[files]]
-file = "mods/ColdSweat-2.4.5.jar"
-hash = "94998dcaa29fe02ef1c610b775c0134ecece4249271773af216be6c8ff0c0f17"
-
-[[files]]
-file = "mods/ThirstWasTaken2-1.13.0+1.21.1-neoforge.jar"
-hash = "ba7b4e0efb021a522ebdb3624e2f47b42fe58fbd063ca66e0fd95fa042c24e75"
-
-[[files]]
 file = "mods/ae2qol-neoforge-1.21.1-0.1.1.jar"
 hash = "74d16085dd1d95ac41f7a6f0d9bd3d8cfe5e566e2c11802781b0a125096af5ed"
 
@@ -348,6 +336,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
+metafile = true
+
+[[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "426ad3f9471570e8e1105c423a4ee9755268a971952ea2a95ccf7220886bf1fb"
 metafile = true
 
 [[files]]
@@ -402,6 +395,11 @@ hash = "005452c475e4ade3865fd70d9f16ac372736c1c659a06586172bb4512d117995"
 metafile = true
 
 [[files]]
+file = "mods/cold-sweat.pw.toml"
+hash = "f5bdf8773eaffea8c1b0c54240dea906464b966660f0c35943b7678984decfad"
+metafile = true
+
+[[files]]
 file = "mods/collective.pw.toml"
 hash = "dc2e094fcd4b3d6976143e9d48736a5bbaac4af679e4896e5622e1aba9145f60"
 metafile = true
@@ -427,8 +425,9 @@ hash = "9d6211af651095fc4be088a228f02973a028437b4b19c1483753e4fd4cf044d7"
 metafile = true
 
 [[files]]
-file = "mods/create-1.21.1-6.0.10.jar"
-hash = "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+file = "mods/create.pw.toml"
+hash = "650bdcc1bd1e36c75ccb960453a0bf348b77a69f33ec29c7228d53df8b48921e"
+metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
@@ -444,10 +443,6 @@ metafile = true
 file = "mods/curios.pw.toml"
 hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
-
-[[files]]
-file = "mods/darkness-1.2.1.jar"
-hash = "d45f9ea7af9e416e51320053a56b3b6124d656867b330c80f7e0864c1fea7286"
 
 [[files]]
 file = "mods/dimension-leak-fix.pw.toml"
@@ -579,8 +574,9 @@ hash = "fa2d61b9c6b4446bbad9767e20bbd43c8c1e25bf0f7ecc9a237bf995456d02f5"
 metafile = true
 
 [[files]]
-file = "mods/gnetum-3.3.8.jar"
-hash = "b7bb558270db9114a152d24be4926e293cb4ca83f2a239ecabc6e5a9991175fe"
+file = "mods/gnetum.pw.toml"
+hash = "b0ab90546ecf130c3ac95406069f831f24f565a02563ff8581073cf2d51d4454"
+metafile = true
 
 [[files]]
 file = "mods/golem-core.pw.toml"
@@ -651,8 +647,9 @@ hash = "459ad35820154fa0af965f92f9e7f7198028e46c5484ca899bdbd267d2e4eef5"
 metafile = true
 
 [[files]]
-file = "mods/krypton-neoforge-1.21.1-0.2.20.jar"
-hash = "e88d82971a01a6e4f8cb4c78bfb88dd2658ed969ed453ce92953addb3394f356"
+file = "mods/krypton-fnp.pw.toml"
+hash = "d2b61966e268d141c61d99e2ca9887414ba81c3b6bde1dd82757e3b98a48f8b3"
+metafile = true
 
 [[files]]
 file = "mods/lexiconfig.pw.toml"
@@ -834,8 +831,9 @@ file = "mods/radialmenu-neoforge-1.21.1-0.1.1.jar"
 hash = "cf621fd07f1dfa16bba5a22415ee95adf31ce82b23bccb33f62c7aa3d217b772"
 
 [[files]]
-file = "mods/railwaysuntold-1.21.1-neoforge-1.2.4.2.jar"
-hash = "3b0a4a6044341a2b85229027e0dd814664664b440389f05633527158bc84d7dd"
+file = "mods/railways-untold.pw.toml"
+hash = "0f0e99aac9654d50f3e2865649b34a5d6ce592942ea66824b0b03a0a5fab2376"
+metafile = true
 
 [[files]]
 file = "mods/rechiseled.pw.toml"
@@ -956,8 +954,18 @@ hash = "6ddc9ee3b1bc5c38d34cb12373334a5c0b98d07e59c26d7e3410b0ae7da926fb"
 metafile = true
 
 [[files]]
+file = "mods/thirst-was-taken-2.pw.toml"
+hash = "a11b098e5421fd0877caabe2e64ea1b895d2475f79ac785eb0e9e3bd7ba059de"
+metafile = true
+
+[[files]]
 file = "mods/tool-belt.pw.toml"
 hash = "6e858314972147e4748f68e5ad8feb7039bfd8a885b952f9c3bf8d3a845e8dc9"
+metafile = true
+
+[[files]]
+file = "mods/true-darkness-biomes.pw.toml"
+hash = "be51939c573158071a3f1a51628bb60aa31102a160d7deaf31a1c363356e2fee"
 metafile = true
 
 [[files]]
@@ -976,17 +984,23 @@ hash = "67f953d88927705421dbcc67c998fe38e8f783e7d2cce13ba0fdd021dcdd347c"
 metafile = true
 
 [[files]]
-file = "mods/wfchat-0.1.0+1.21.1-neoforge.jar"
-hash = "76501de2c094f617847456ab31c95f7b5b261ea59c5ad814324d16e83e20cf18"
-
-[[files]]
-file = "mods/wflib.pw.toml"
-hash = "4719f9d0f7b2bd07fced04145d9f0ecfe3b1ca0474dd39fa78a94363b6f5a6f8"
+file = "mods/warfactory-ultimate-weight.pw.toml"
+hash = "9f5408c82276de6af0d5053d597ed89ec829ddacf896135d9dffb9c00bb8c6de"
 metafile = true
 
 [[files]]
-file = "mods/wfweight-1.21.1-NeoForge-1.3.0.jar"
-hash = "eca18ac98460739f1fa923ff7fe286f12efb2af4c8b355acc0d08d7a56f410d1"
+file = "mods/wfchat.pw.toml"
+hash = "42d45f4b4bd57f04f5d09719bd41050044f2cfe121c402f62be7f3085406ed8d"
+metafile = true
+
+[[files]]
+file = "mods/wflib.pw.toml"
+hash = "a1d6b2fcb7b71bd956e7cfaf4d258aeb0820bf910e12696c1e47ff8aca3fc9b1"
+metafile = true
+
+[[files]]
+file = "mods/wfmedical-0.3.3.jar"
+hash = "90a058b51d2e0a0ec36ec14b9b870b48560d846e30235da9ec9c0b57c9f969eb"
 
 [[files]]
 file = "mods/what-are-they-up-to.pw.toml"

@@ -1,0 +1,13 @@
+name = "Krypton FNP"
+filename = "krypton-neoforge-1.21.1-0.2.20.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JkxWVYwU/versions/ppmRjkMj/krypton-neoforge-1.21.1-0.2.20.jar"
+hash-format = "sha1"
+hash = "e589a5dce804ee63ce6f1888f10208e549135fea"
+
+[update]
+[update.modrinth]
+mod-id = "JkxWVYwU"
+version = "ppmRjkMj"

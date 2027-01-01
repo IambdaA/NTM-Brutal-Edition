@@ -1,0 +1,13 @@
+name = "True Darkness"
+filename = "darkness-1.2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/c44xmpkF/versions/bORmByU7/darkness-1.2.1.jar"
+hash-format = "sha1"
+hash = "ebd256c7f4f688446079e7ee8769a3af88ccf03b"
+
+[update]
+[update.modrinth]
+mod-id = "c44xmpkF"
+version = "bORmByU7"
