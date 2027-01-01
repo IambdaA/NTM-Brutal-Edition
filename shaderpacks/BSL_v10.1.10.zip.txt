@@ -1,0 +1,10 @@
+ADVANCED_MATERIALS=true
+MATERIAL_FORMAT=1
+ALBEDO_METAL=true
+AO=true
+SHADOW=true
+SHADOW_FILTER=true
+SHADOW_COLOR=false
+LIGHT_SHAFT=false
+shadowMapResolution=1536
+shadowDistance=192.0

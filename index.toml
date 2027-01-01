@@ -1,8 +1,28 @@
 hash-format = "sha256"
 
 [[files]]
+file = "CHANGELOG.md"
+hash = "66c517521152132f00bc57a92b3ed909c6f82d6bde4306f5a449f0617e598183"
+
+[[files]]
+file = "LICENSE"
+hash = "ae0ab254b399da178000aa9013c6abd06a79a4961762e63432791c3224e2f04e"
+
+[[files]]
+file = "README.md"
+hash = "afcfb4a3272f739393094819e991883c84875d38cda9d82466cce5b4347ec1e8"
+
+[[files]]
+file = "config/DistantHorizons.toml"
+hash = "32110825bde7c751ed7a856f03dbafae34bdd884892ccece89754eaa3bb2dffe"
+
+[[files]]
 file = "config/fallingtree.json"
 hash = "d50dc1e6fe28cd2ab580492672b9adf95776beef8222ddfca2ade700f1a9cc02"
+
+[[files]]
+file = "config/flywheel-client.toml"
+hash = "8b017cb960c81642f4c072d805494d749d2ef77aaab1f84803b8b10a9697a17a"
 
 [[files]]
 file = "config/ftbessentials.snbt"
@@ -13,8 +33,16 @@ file = "config/hbm.cfg"
 hash = "788fc892ca8c8f8ca603617532e405314566ff973ac4f8169c88591115287c22"
 
 [[files]]
+file = "config/hbm_farview-client.toml"
+hash = "e8efebc069b7ec1f1f5b5323b9343a68c422bbc67840646d1be2729cdda54dbc"
+
+[[files]]
 file = "config/immersive_paintings/common_config.toml"
 hash = "0f0ed144b3935b7fd220403b4f09db1672981f185633c5b96eec361070247b7b"
+
+[[files]]
+file = "config/iris.properties"
+hash = "423805fa15a8bc2f68f0d69767314b70ebdf818ef1de537892d1b9b3f2b54865"
 
 [[files]]
 file = "config/mobsinfo.properties"
@@ -41,6 +69,14 @@ hash = "402fcad87b4653e836e27ec9a0d1ea2c1b23bad7f58519e95f41251eeb0d3ce7"
 preserve = true
 
 [[files]]
+file = "config/sodium-options.json"
+hash = "03dd55b445fe62f0cfebdef2a2f39054285cdaeadda75d1bfb944f30ba32c025"
+
+[[files]]
+file = "config/sodiumdynamiclights-client.toml"
+hash = "ea0f2f591a02332708d4dd9c4cfa6772030d44e997c17fd9b8c92d52dcfb551e"
+
+[[files]]
 file = "config/tectonic.json"
 hash = "5f2ada3d2971cb6f0553fe3daf936b1a0a41d7bb9b3408c2a7211cde10ba3419"
 
@@ -59,6 +95,190 @@ hash = "c6730ce1040448fcb5c4e62bb2316730bbe2697f3ef1220464fbbb1b9a2a66d5"
 [[files]]
 file = "config/wflib/systems.toml"
 hash = "24ef28974c933131d2defa37ed39f804a3f38f26be499bcf4332415d05feda7c"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "27eb6c54afd5d3cb3c0812c733f9962069b46744d4087dd76191e3c93fc789e0"
+
+[[files]]
+file = "licences/ae2qol-neoforge-1.21.1-0.1.1/COPYING"
+hash = "e947475f2854c961ab0b659cc6a6ac18b9cfcba15e7835996ceb216127c89c97"
+
+[[files]]
+file = "licences/ae2qol-neoforge-1.21.1-0.1.1/LICENSE"
+hash = "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+
+[[files]]
+file = "licences/ae2qol-neoforge-1.21.1-0.1.1/LICENSE-AE2.txt"
+hash = "7d327022a0d4d163f7ab0e199304a82c258d7812267b41b1dacf99cfccbcc2c7"
+
+[[files]]
+file = "licences/ae2qol-neoforge-1.21.1-0.1.1/LICENSE-NotEnoughEnergistics.txt"
+hash = "c908b64a194159f1ba2cbc6195a17d70ece3557f1e2ab0781806772c0fe324a6"
+
+[[files]]
+file = "licences/ahf-neoforge-1.21.1-1.0.10/LICENSE"
+hash = "91a113c38c2e791d73a70bceba581aeeb55f0f1363c205129246ab40abc3b311"
+
+[[files]]
+file = "licences/anextratouch-neoforge-1.21.1-0.1.0/COPYING"
+hash = "cc5470feed66192387f06ae93aed0bd4fefae5a5fd7c1e54a4acf4ea64f1028b"
+
+[[files]]
+file = "licences/anextratouch-neoforge-1.21.1-0.1.0/LICENSE"
+hash = "3b361c671e4b53ce04b62f7376b8fceb48c661e15032155ad44b1d7fcb3c7236"
+
+[[files]]
+file = "licences/anextratouch-neoforge-1.21.1-0.1.0/THIRD_PARTY_NOTICES.md"
+hash = "7ddf368454ddf7644d889c4992444c0d236b53b4297f90de5d2a78756451d63e"
+
+[[files]]
+file = "licences/bogosorter-neoforge-1.21.1-0.1.2/COPYING"
+hash = "e947475f2854c961ab0b659cc6a6ac18b9cfcba15e7835996ceb216127c89c97"
+
+[[files]]
+file = "licences/bogosorter-neoforge-1.21.1-0.1.2/LICENSE"
+hash = "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+
+[[files]]
+file = "licences/catchup-neoforge-1.21.1-0.1.0/COPYING"
+hash = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+
+[[files]]
+file = "licences/catchup-neoforge-1.21.1-0.1.0/COPYING.LESSER"
+hash = "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+
+[[files]]
+file = "licences/catchup-neoforge-1.21.1-0.1.0/LICENSE"
+hash = "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+
+[[files]]
+file = "licences/catchup-neoforge-1.21.1-0.1.0/THIRD_PARTY_NOTICES.md"
+hash = "6952c6ceff7ef678b4ad0de8d4a3b92ae7ab7a84c1117d79b9c1e37dd3f390d5"
+
+[[files]]
+file = "licences/chromatictooltips-neoforge-1.21.1-0.1.1/COPYING"
+hash = "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+
+[[files]]
+file = "licences/chromatictooltips-neoforge-1.21.1-0.1.1/LICENSE"
+hash = "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+
+[[files]]
+file = "licences/chromatictooltips-neoforge-1.21.1-0.1.1/THIRD_PARTY_NOTICES.md"
+hash = "b33eaa5adadf1941271b440b3771fa541eac093c76bebc59104709c6b1ebff56"
+
+[[files]]
+file = "licences/claimwings-neoforge-1.21.1-0.1.0/LICENSE"
+hash = "fb63c6193e60823e11ca17cd05ddcb50c4f8790b67459a0c81baeb90c63b5ad7"
+
+[[files]]
+file = "licences/holoinventory-neoforge-1.21.1-0.1.1/COPYING"
+hash = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+
+[[files]]
+file = "licences/holoinventory-neoforge-1.21.1-0.1.1/LICENSE"
+hash = "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+
+[[files]]
+file = "licences/holoinventory-neoforge-1.21.1-0.1.1/THIRD_PARTY_NOTICES.md"
+hash = "0003e2af59ca328a7281065f7770cfde52202cd92f1b20149de8fa9ad5a2de06"
+
+[[files]]
+file = "licences/ingameinfoxml-neoforge-1.21.1-0.1.4/LICENSE"
+hash = "f6c82c3a15187b90f879852308542634cd3bf60b9a3941212e5cac938be9057c"
+
+[[files]]
+file = "licences/mishmash-neoforge-1.21.1-0.1.0/COPYING"
+hash = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+
+[[files]]
+file = "licences/mishmash-neoforge-1.21.1-0.1.0/LICENSE"
+hash = "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+
+[[files]]
+file = "licences/mishmash-neoforge-1.21.1-0.1.0/THIRD_PARTY_NOTICES.md"
+hash = "914c88610daf91cbd93e4056d8bd451fe68816879c14cf07ab45c03e7372820f"
+
+[[files]]
+file = "licences/neikit-neoforge-1.21.1-0.1.0/LICENSE"
+hash = "0d46fb6cd5ef4bd39c5e2c1361efdbaeec36cea3b85fb936161c6c3c5025f37c"
+
+[[files]]
+file = "licences/neiplanner-neoforge-1.21.1-0.1.4/LICENSE"
+hash = "da1f6ba93dabe965b0a98ebbdfad757d6e96074d31889a4d7ccf4534fb72fbe4"
+
+[[files]]
+file = "licences/neiplanner-neoforge-1.21.1-0.1.4/THIRD_PARTY_NOTICES.md"
+hash = "563263711ef60cc25ca05a5e12741cb4a07dcf5fbc0fd6e816d9b3c753ffe29f"
+
+[[files]]
+file = "licences/ntmadditions-0.5.1.1-radiation-fix/CHANGES.md"
+hash = "62b1601a33e2f43485e37f88143f4af82c629514c3e2ff54d411706b95a1049d"
+
+[[files]]
+file = "licences/ntmadditions-0.5.1.1-radiation-fix/LICENSE"
+hash = "cd27c10c4fc7b89a717f27e02103631e26b346b37842f2547bc02d8acad06afc"
+
+[[files]]
+file = "licences/ntmadditions-0.5.1.1-radiation-fix/source/radiation-fix.patch"
+hash = "3306d27b80d37966a5c1c504fc7605172d6885bc0daaa5b51806d3475bdb61d7"
+
+[[files]]
+file = "licences/ntmbrutal-recipes-0.1.0/LICENSE"
+hash = "fb63c6193e60823e11ca17cd05ddcb50c4f8790b67459a0c81baeb90c63b5ad7"
+
+[[files]]
+file = "licences/ntnh-ae2-recipes-0.1.0/LICENSE"
+hash = "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+
+[[files]]
+file = "licences/properfactories-neoforge-1.21.1-0.1.0/LICENSE"
+hash = "fb63c6193e60823e11ca17cd05ddcb50c4f8790b67459a0c81baeb90c63b5ad7"
+
+[[files]]
+file = "licences/radialmenu-neoforge-1.21.1-0.1.1/LICENSE"
+hash = "5a767d7d8d790c93a9a64c0deccbeae0e5ba817c01d5949815d62431ea6b9eea"
+
+[[files]]
+file = "licences/radialmenu-neoforge-1.21.1-0.1.1/LICENSE-phosphor"
+hash = "e0cb08f4da9bf7853771e0a4888a3be5906417f014cb317a02db2bd80fb3571c"
+
+[[files]]
+file = "licences/radialmenu-neoforge-1.21.1-0.1.1/THIRD_PARTY_NOTICES.md"
+hash = "947ce79ddf8e96002f24a608824c68a36761f2ff218060ebc0658683fece8317"
+
+[[files]]
+file = "licences/simple_trowel-neoforge-1.21.1-1.1.0/LICENSE"
+hash = "4d01e3dd11722ee2aa2045944fa1aa7ff0469dfda9ac6d3e7ff083e8f3f05672"
+
+[[files]]
+file = "licences/superchunk-0.7.0-nuke-fix/APACHE-2.0.txt"
+hash = "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+
+[[files]]
+file = "licences/superchunk-0.7.0-nuke-fix/CHANGES.md"
+hash = "9ac01fd994d5f9e97a6b0fd765fff92c18e6f38139377db3550d2b18abf6708c"
+
+[[files]]
+file = "licences/superchunk-0.7.0-nuke-fix/COPYING"
+hash = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+
+[[files]]
+file = "licences/superchunk-0.7.0-nuke-fix/LICENSE"
+hash = "7d3a95e5e06978064ed3f8e2b7c8f845e7fd8a405294727cc708f94cb83b8059"
+
+[[files]]
+file = "licences/superchunk-0.7.0-nuke-fix/LICENSE-LWJGL.md"
+hash = "4c2f770897d0cfda4d9a65bb4d6d6983dccfd57d4c7eb74ea5ded0762cbc0e75"
+
+[[files]]
+file = "licences/superchunk-0.7.0-nuke-fix/NOTICE"
+hash = "b4e7045f7c4255bdf91c1627b213abbf70d20357b98bcad8bb62bea09e515cdc"
+
+[[files]]
+file = "licences/superchunk-0.7.0-nuke-fix/source/nuke-fix.patch"
+hash = "a89aadae7e415608db0e291c7cdfb581894725e8704c0045948605fafe629434"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -156,6 +376,11 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "dc2e094fcd4b3d6976143e9d48736a5bbaac4af679e4896e5622e1aba9145f60"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "58bc8d6ae41bbe4e2fde516c3c0029fcbcec9f871e3aa36270235a16f98725d0"
 metafile = true
 
 [[files]]
@@ -344,6 +569,11 @@ hash = "2f4c29aa2edd4bbdcfb082c8cbe44aff682dda4e62983487a67a42f7219d0b45"
 [[files]]
 file = "mods/integratedntwiki.pw.toml"
 hash = "1b7991d0148311ddb9c799e418994433b43375376f89d1a9f2c0179f29d39b7a"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "5dd7bc1d1fa636ab4b208e06d32efdb4b6c7ffecc02baa20cf6fbec85f0208a5"
 metafile = true
 
 [[files]]
@@ -554,11 +784,6 @@ hash = "6d3869d1595e345b3445d13d6b901ab705aff521bf2bb911cff703c80e2ec3a6"
 metafile = true
 
 [[files]]
-file = "mods/shine-vfx.pw.toml"
-hash = "592c980cbc79892149dd38a32436d3e891e1de0f17581515c333a474485f2126"
-metafile = true
-
-[[files]]
 file = "mods/simple-radio.pw.toml"
 hash = "903b0e186795206fa81523db6b7313d3c294d0dca3f3bf5187d4fa1ac212c1b9"
 metafile = true
@@ -710,3 +935,39 @@ metafile = true
 file = "options.txt"
 hash = "0ea8e51f53da593e265694b79aeedb2bfe9aec04e1c5adfe703fad0615150000"
 preserve = true
+
+[[files]]
+file = "shaderpacks/BSL_v10.1.10.zip.txt"
+hash = "369e2085ee634f79992e9e8d03bf16d436e6f3069e71f7124c9fdb371e15d1c0"
+
+[[files]]
+file = "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt"
+hash = "3248da3c50d2543c9dcfda93f48bbf72fa6441f09f16ff6a982ff0f0a1f8998b"
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt"
+hash = "60cf5c8677e2533771c84715448e4b0ef0eda4583062454097d4313c1cc9b82b"
+
+[[files]]
+file = "shaderpacks/bliss-shader.pw.toml"
+hash = "f04b7b5f187a5c55411485b2e49fc5a96fb604f60513440e558dec18a6aad1cb"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "0c5145fe347b570aa0dc5f8167037a169c2d56dcec2abdc0fa46b59f25dd1472"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "fdbfa1b6a96aaca2181d1890f42a980da911e12b1a6d3b7ed7abe3a1f4052796"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "257594041ba9b973f9c117a1b969129aea3b9498c7b417d1752fb4e6fcb4c521"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon_v1.4.zip.txt"
+hash = "e9486fed8559d333ee19396ece8f659dd4db5428ada771704ec48606783c6444"

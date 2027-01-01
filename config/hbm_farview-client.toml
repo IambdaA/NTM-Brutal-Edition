@@ -1,0 +1,130 @@
+#Show the mushroom cloud and the large blast effects from far away, beyond the render distance.
+blastEffects = true
+#Show NTM missiles in flight from far away, beyond the render distance.
+missiles = true
+#Draw the missile smoke from far away. Beyond 350 blocks it is thinner and the puffs are larger.
+missileSmoke = true
+#Replace the vanilla clouds with the Far View clouds. They show even when the vanilla Clouds setting is Off (Distant Horizons switches it off). Turn off to get the original clouds back.
+customClouds = false
+
+#Weather of the Far View clouds. Only visual and only for this player; the world does not change.
+[weather]
+	#Rain and thunderstorms slowly close the clouds into one layer. They break apart again after the rain.
+	rainClosesClouds = true
+	#How many seconds the clouds take to close when the rain starts; they grow in small steps. 0 closes them at once.
+	# Default: 6
+	# Range: 0 ~ 600
+	rainCloseSeconds = 6
+	#How many seconds the clouds take to break apart after the rain. 0 opens them at once.
+	# Default: 180
+	# Range: 0 ~ 1800
+	rainOpenSeconds = 180
+	#Large groups of darker clouds appear now and then, with rain below them.
+	rainGroups = true
+	#Chance in percent that a rain group appears in an area of about 1000 x 1000 blocks during one day.
+	# Default: 15
+	# Range: 0 ~ 100
+	rainGroupChance = 15
+	#Rain groups flash with lightning now and then.
+	lightning = true
+	#After a nuclear explosion, groups of black clouds appear downwind of it. Dust falls under them.
+	fallout = true
+	#Chance in percent that a nuclear explosion brings fallout.
+	# Default: 100
+	# Range: 0 ~ 100
+	falloutChance = 100
+	#For how many minutes after the explosion new fallout groups appear.
+	# Default: 10
+	# Range: 1 ~ 60
+	falloutMinutes = 10
+	#Largest distance in blocks from the explosion at which a fallout group appears.
+	# Default: 2000
+	# Range: 300 ~ 8000
+	falloutDistance = 2000
+	#How far you can see under a fallout cloud, in blocks.
+	# Default: 3
+	# Range: 2 ~ 256
+	falloutFogDistance = 3
+	#Shortest time in minutes one fallout group stays.
+	# Default: 15
+	# Range: 1 ~ 120
+	falloutMinMinutes = 15
+	#Longest time in minutes one fallout group stays.
+	# Default: 30
+	# Range: 1 ~ 120
+	falloutMaxMinutes = 30
+	#The pressure wave of a nuclear explosion pushes the clouds away and leaves a clear ring around the mushroom cloud.
+	blastPushesClouds = true
+	#Radius in blocks of the clear ring the pressure wave leaves in the clouds.
+	# Default: 300
+	# Range: 50 ~ 2000
+	blastCloudRadius = 300
+	#Where NTM chimneys, the blast furnace or wood burners keep smoking, grey smog clouds form above them and drift away with the wind. Under them a light grey haze closes in.
+	smogClouds = true
+
+#Effects of a nuclear explosion on the screen. Only visual and only for this player.
+[explosion]
+	#Far View draws the flash of a nuclear explosion instead of NTM. Turn off to get the original NTM flash back.
+	blastFlash = true
+	#REALISM: like a real nuclear flash: a short flash and a longer second one, the view stays bleached for a few seconds and an afterimage stays if you looked at it; longer at night. CINEMATIC: a short white flash and an orange glare, then the world goes dark for a few seconds and only the explosion glows.
+	#Allowed Values: REALISM, CINEMATIC
+	flashMode = "REALISM"
+	#Distance in blocks at which the flash fades out completely. It is full up to 40 % (REALISM) or half (CINEMATIC) of this distance.
+	# Default: 3000
+	# Range: 200 ~ 10000
+	flashDistance = 3000
+	#How many seconds the world stays dark in the CINEMATIC mode.
+	# Default: 8
+	# Range: 2 ~ 30
+	cinematicSeconds = 8
+
+#Smoke of NTM chimneys, the blast furnace and the wood burner. Only visual.
+[smoke]
+	#Far View draws the smoke of NTM chimneys, the blast furnace and the wood burner: thick rolling puffs that rise, spread and drift with the wind. Turn off to get the NTM smoke back.
+	customSmoke = true
+	#Size of the smoke puffs.
+	# Default: 1.0
+	# Range: 0.5 ~ 3.0
+	smokeSize = 1.0
+	#How solid the smoke is. With 1.0 nothing can be seen through the middle of the plume.
+	# Default: 0.8
+	# Range: 0.2 ~ 1.0
+	smokeOpacity = 0.8
+	#How long the smoke stays in the air. 1.0 is as long as in NTM.
+	# Default: 1.0
+	# Range: 0.5 ~ 3.0
+	smokeLifetime = 1.0
+
+#What breathing NTM coal dust or asbestos looks and sounds like. Only visual and only for this player.
+[breathing]
+	#In coal dust: grey dust in the air, dark specks on the screen, a grey fog that lasts 2 seconds after leaving the dust, and a cough when NTM says the dust is being breathed. A mask stops the cough.
+	coalDustEffects = true
+	#With asbestos: fast heavy breathing, the view darkens at the edges with every breath and faint white fibres float around.
+	asbestosEffects = true
+	#How many seconds the asbestos breathing takes to calm down after the last contact.
+	# Default: 5
+	# Range: 1 ~ 30
+	asbestosLinger = 5
+
+#Heat of the NTM heaters and hot NTM machines, of lit furnaces, smokers and blast furnaces, and of lava, fire, campfires and magma blocks. Only visual.
+[heat]
+	#Hot heaters glow red to orange. The more heat they hold, the stronger the glow.
+	heatGlow = true
+	#How bright the glow of a hot heater is.
+	# Default: 1.0
+	# Range: 0.1 ~ 2.0
+	heatGlowStrength = 1.0
+	#How far the glow spreads from the middle of the heater's top. 1.0 reaches the edges.
+	# Default: 1.0
+	# Range: 0.2 ~ 1.0
+	heatGlowSize = 1.0
+	#Near a hot heater or on top of it the air shimmers on the screen and the edges of the view turn red to orange.
+	heatScreenEffects = true
+	#How far the heat is felt. 1.0 is up to 6 blocks from a fully hot heater and 5 blocks from lava.
+	# Default: 1.0
+	# Range: 0.25 ~ 4.0
+	heatReach = 1.0
+	#How strong the shimmer and the red edges of the view are.
+	# Default: 1.0
+	# Range: 0.1 ~ 2.0
+	heatScreenStrength = 1.0
