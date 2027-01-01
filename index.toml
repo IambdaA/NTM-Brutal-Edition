@@ -98,7 +98,11 @@ hash = "24ef28974c933131d2defa37ed39f804a3f38f26be499bcf4332415d05feda7c"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "27eb6c54afd5d3cb3c0812c733f9962069b46744d4087dd76191e3c93fc789e0"
+hash = "f638502e30e0dd791e560ecfcc09df1141a132eac274f8bbd884a638e1684e88"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "649ca4fdcb7037f0557eac10b8dceb122ee2d28935ea0fd45176a0a0daf9ca33"
 
 [[files]]
 file = "licences/ae2qol-neoforge-1.21.1-0.1.1/COPYING"
@@ -747,7 +751,7 @@ hash = "f369a83fb67d25d0a278aca02ca501db8fee2ebb36057d1fdadff6c143b4a23f"
 
 [[files]]
 file = "mods/ntmpdarules-neoforge-1.21.1-0.1.0.jar"
-hash = "3ace7d69bfe7f65c2fb7982c11532156b3296b41a31ab3e4e8baa37f2d888624"
+hash = "ad3bc1fe5527dde2b4c3e529c89cb47a6cfbc948f28e8f24dccc45cb1e95c07c"
 
 [[files]]
 file = "mods/ntmpresets-neoforge-1.21.1-0.1.0.jar"
@@ -987,7 +991,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "0ea8e51f53da593e265694b79aeedb2bfe9aec04e1c5adfe703fad0615150000"
+hash = "b7079937f76395eacaa77f95b2ee6b56557f54bc48fa35214c7940c04e2f3d8c"
 preserve = true
 
 [[files]]

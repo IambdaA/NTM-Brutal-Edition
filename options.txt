@@ -10,3 +10,5 @@ key_key.voice_chat_group:key.keyboard.unknown
 key_key.hide_icons:key.keyboard.unknown
 key_key.toolbelt.open:key.keyboard.x
 key_key.toolbelt.slot:key.keyboard.unknown
+key_gui.xaero_open_map:key.keyboard.unknown
+key_gui.xaero_enlarge_map:key.keyboard.unknown
