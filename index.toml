@@ -286,6 +286,10 @@ hash = "e5a83bbfe02bb1587cf23a11d8c95726f5c788d7a2776b6ef022c1ec4691a064"
 metafile = true
 
 [[files]]
+file = "mods/AsyncParticles-21.1.4.14+1.21.1.jar"
+hash = "f5a113296288f3e9b04726f1e4ee0bce82f6dde22db216d9a511e85f501fed56"
+
+[[files]]
 file = "mods/ColdSweat-2.4.5.jar"
 hash = "94998dcaa29fe02ef1c610b775c0134ecece4249271773af216be6c8ff0c0f17"
 
@@ -556,6 +560,10 @@ hash = "fa2d61b9c6b4446bbad9767e20bbd43c8c1e25bf0f7ecc9a237bf995456d02f5"
 metafile = true
 
 [[files]]
+file = "mods/gnetum-3.3.8.jar"
+hash = "b7bb558270db9114a152d24be4926e293cb4ca83f2a239ecabc6e5a9991175fe"
+
+[[files]]
 file = "mods/golem-core.pw.toml"
 hash = "16bcd8075fada4064e9bce834a245dd94c1275e2fd9cc822fb195e71680e49a2"
 metafile = true
@@ -622,6 +630,10 @@ metafile = true
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "459ad35820154fa0af965f92f9e7f7198028e46c5484ca899bdbd267d2e4eef5"
 metafile = true
+
+[[files]]
+file = "mods/krypton-neoforge-1.21.1-0.2.20.jar"
+hash = "e88d82971a01a6e4f8cb4c78bfb88dd2658ed969ed453ce92953addb3394f356"
 
 [[files]]
 file = "mods/lexiconfig.pw.toml"
