@@ -29,6 +29,10 @@ file = "config/ftbessentials.snbt"
 hash = "76196d02c194ffdc93f08c6b1c3edc53a1e2e9cc1f15d28c5d9d528c5fc22f10"
 
 [[files]]
+file = "config/ftblibrary-client.snbt"
+hash = "5d5998f6c03132f283ffd2ad440af86b5b5d4eed43bced6cfcfba76ca42a7d39"
+
+[[files]]
 file = "config/hbm.cfg"
 hash = "788fc892ca8c8f8ca603617532e405314566ff973ac4f8169c88591115287c22"
 
@@ -759,11 +763,11 @@ hash = "f369a83fb67d25d0a278aca02ca501db8fee2ebb36057d1fdadff6c143b4a23f"
 
 [[files]]
 file = "mods/ntmpdarules-neoforge-1.21.1-0.1.0.jar"
-hash = "ad3bc1fe5527dde2b4c3e529c89cb47a6cfbc948f28e8f24dccc45cb1e95c07c"
+hash = "591ad7886b693a5d619895fbc4491fae85909b3af334e213e953efe49f0e4a1d"
 
 [[files]]
 file = "mods/ntmpresets-neoforge-1.21.1-0.1.0.jar"
-hash = "83e6026405de01168be5f161e95f9c52b65074df5f5f30d8d365cd1d3b2a53e7"
+hash = "8a6b4b5ea504c8747359ad507af7a0918b52622411b0d7953ccba8c6519d875f"
 
 [[files]]
 file = "mods/ntmthermalize-neoforge-1.1.0+1.21.1.jar"
@@ -999,7 +1003,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "b7079937f76395eacaa77f95b2ee6b56557f54bc48fa35214c7940c04e2f3d8c"
+hash = "c6465f9c099f10074a6c3ec55f3efaf49ce3878dbe75e11955b80d16984613e9"
 preserve = true
 
 [[files]]

@@ -12,3 +12,5 @@ key_key.toolbelt.open:key.keyboard.x
 key_key.toolbelt.slot:key.keyboard.unknown
 key_gui.xaero_open_map:key.keyboard.unknown
 key_gui.xaero_enlarge_map:key.keyboard.unknown
+key_key.ftbchunks.map:key.keyboard.unknown
+key_key.ftbchunks.claim_manager:key.keyboard.unknown
