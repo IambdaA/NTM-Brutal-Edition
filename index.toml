@@ -93,6 +93,10 @@ file = "config/sodiumdynamiclights-client.toml"
 hash = "ea0f2f591a02332708d4dd9c4cfa6772030d44e997c17fd9b8c92d52dcfb551e"
 
 [[files]]
+file = "config/superchunk.properties"
+hash = "36d34bc8da625f59be9d78e08f51b0db7785e401ee275802d6182cb4d44a638b"
+
+[[files]]
 file = "config/tectonic.json"
 hash = "5f2ada3d2971cb6f0553fe3daf936b1a0a41d7bb9b3408c2a7211cde10ba3419"
 
