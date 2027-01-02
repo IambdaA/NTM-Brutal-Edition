@@ -796,8 +796,8 @@ file = "mods/ntmthermalize-neoforge-1.1.0+1.21.1.jar"
 hash = "2148a48deb0437be0d277e94bea52f0cebd8ba8fa2e253e551db1a63b8263073"
 
 [[files]]
-file = "mods/ntmtinkering-neoforge-1.21.1-0.2.0.jar"
-hash = "3cf50c6bd3b9c6fb4e62886a8150fd616421ad02e2b4f977c4589d943b5176ab"
+file = "mods/ntmtinkering-neoforge-1.21.1-0.2.1.jar"
+hash = "ffd9b408b2f96665edc9dbbbf85b59fccf1dc6f1801d89acfc45fcb819cbbd2b"
 
 [[files]]
 file = "mods/ntnh-ae2-recipes-0.1.0.jar"
