@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "fb77eaa0e4fc35df489a74ddcf28c09506b6d31c3ec80a76229f9dc59c5a9c0b"
+hash = "86fb188ac7dc2447fcd1797650fca0dc5d1760b156026385f8c6e05ea0237fcc"
 
 [[files]]
 file = "LICENSE"
