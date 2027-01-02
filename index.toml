@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "86fb188ac7dc2447fcd1797650fca0dc5d1760b156026385f8c6e05ea0237fcc"
+hash = "1bf5b0c966aa716eb05c44adc11a9f79b30c9ab5def95f6c81f69512bc71c493"
 
 [[files]]
 file = "LICENSE"
@@ -19,6 +19,10 @@ hash = "32110825bde7c751ed7a856f03dbafae34bdd884892ccece89754eaa3bb2dffe"
 [[files]]
 file = "config/c2me.toml"
 hash = "e9ef0f388020cdcf4ec68ecd9d751ca056f105367a11a7da7b01441993510ea9"
+
+[[files]]
+file = "config/coldsweat/client.toml"
+hash = "9606c9f0ed9d9952771f67cc094d7c13d6f0f4fb132305167ed8bde43378af1a"
 
 [[files]]
 file = "config/fallingtree.json"
@@ -806,6 +810,11 @@ hash = "9739a55fb9bca2de84a5b9b380f7777f567396d5e1fca60d874ece7db14f06df"
 [[files]]
 file = "mods/octolib.pw.toml"
 hash = "873d42ef4ecc1278775885a4cfbb8c41c6f8466443a78a9806d7a993234768be"
+metafile = true
+
+[[files]]
+file = "mods/offscreen-modern.pw.toml"
+hash = "cae1cccf62f087c27a767f5b14c6cb4fc8e0fea7d244fe4792bf00a27dba4dfe"
 metafile = true
 
 [[files]]

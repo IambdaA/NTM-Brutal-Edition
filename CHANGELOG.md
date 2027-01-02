@@ -11,6 +11,8 @@
 - **PDA & UI:** Added starter soulbound PDA with PDA-only Xaero world map, integrated FTB Chunks claims app, and machine/climate apps via `ntmpdarules`. Added `ntmpresets` for client graphics presets and UI fixes.
 
 ### Fixed & Changed
+- Added **Offscreen Modern** (`0.1.0`, client-side).
+- Offset Cold Sweat's world temperature gauge (`[0, -24]`) so it clears WF Weight's stamina readout.
 - Updated **NTM: Continuum** to `1.0.10`, **Golem Core** to `1.0.10`, **NTM: Space** to `1.0.7`, and **GemRender** to `0.2.2`.
 - Fixed Iris `GlResource` double-destroy crash with GemRender on world switch.
 - Fixed Railways Untold + SuperChunk/Starlight sky light NPE (`WorldWrite.writePlainCell`).
