@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CHANGELOG.md"
-hash = "9821f2214e13b091bb8aa4107fa0fa42c7ffc4f14a43165033fb3cc24a399055"
+hash = "0d862d31a67b63403b05b11d514500cfe1f2fd859392a073f882087bea2f3a54"
 
 [[files]]
 file = "LICENSE"
@@ -788,8 +788,8 @@ file = "mods/ntmpdarules-neoforge-1.21.1-0.1.0.jar"
 hash = "3dbc190ea84b4db6191674f7a1c659b6b89a4891b21921e07626096c62a6591e"
 
 [[files]]
-file = "mods/ntmpresets-neoforge-1.21.1-0.1.1.jar"
-hash = "be507d2d5d7510dbeb7e820abe9a7b480e3912cc58b1f41bf27f12a00baf3824"
+file = "mods/ntmpresets-neoforge-1.21.1-0.1.2.jar"
+hash = "5fe132289b816e261509e594de2344d95dfd9fce4ffc01646e5f2679ea55c9b5"
 
 [[files]]
 file = "mods/ntmsubtleqol-neoforge-1.21.1-0.2.2.jar"
