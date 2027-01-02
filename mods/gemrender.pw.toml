@@ -1,13 +1,13 @@
 name = "GemRender"
-filename = "gemrender-0.2.1.jar"
+filename = "gemrender-0.2.2.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "fec9e32332d1ef210fbb4faea137a7b0aeb22699"
+hash = "8ab693c65fe0c06420086100b4a4069bb322c713"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10498807
+file-id = 10802924
 project-id = 1735539

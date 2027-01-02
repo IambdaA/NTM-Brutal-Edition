@@ -1,14 +1,14 @@
 name = "Hbm's Nuclear Tech Mod: Continuum"
-filename = "hbm-neoforge-1.0.9-1.21.1.jar"
+filename = "hbm-neoforge-1.0.10-1.21.1.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha1"
-hash = "ee4822893013da0cf68039d07f548a3d928d95b6"
+hash = "cb2fffa40c276dc8e5631d9ccc4b1adfda3ba5e1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10534741
+file-id = 10810684
 project-id = 1719328

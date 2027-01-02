@@ -11,6 +11,7 @@
 - **PDA & UI:** Added starter soulbound PDA with PDA-only Xaero world map, integrated FTB Chunks claims app, and machine/climate apps via `ntmpdarules`. Added `ntmpresets` for client graphics presets and UI fixes.
 
 ### Fixed & Changed
+- Updated **NTM: Continuum** to `1.0.10`, **Golem Core** to `1.0.10`, **NTM: Space** to `1.0.7`, and **GemRender** to `0.2.2`.
 - Fixed Iris `GlResource` double-destroy crash with GemRender on world switch.
 - Fixed Railways Untold + SuperChunk/Starlight sky light NPE (`WorldWrite.writePlainCell`).
 - Fixed NEI-moved FTB sidebar buttons dropping mouse release events (`TaskNH`, drag-and-drop).

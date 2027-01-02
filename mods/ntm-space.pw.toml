@@ -1,8 +1,8 @@
 name = "NTM: Space"
-filename = "ntmspace-neoforge-1.0.6+1.21.1.jar"
+filename = "ntmspace-neoforge-1.0.7+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Warfactory-Official/NTM-Continuum-Space/releases/download/v1.0.6/ntmspace-neoforge-1.0.6%2B1.21.1.jar"
+url = "https://github.com/Warfactory-Official/NTM-Continuum-Space/releases/download/v1.0.7/ntmspace-neoforge-1.0.7%2B1.21.1.jar"
 hash-format = "sha1"
-hash = "e0da94fea3d2b1334f20dc85a4706e5bdbffa2e1"
+hash = "fbeee4736b7a159989981e1b882d637772c0d1c0"
