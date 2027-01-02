@@ -17,6 +17,10 @@ file = "config/DistantHorizons.toml"
 hash = "32110825bde7c751ed7a856f03dbafae34bdd884892ccece89754eaa3bb2dffe"
 
 [[files]]
+file = "config/c2me.toml"
+hash = "e9ef0f388020cdcf4ec68ecd9d751ca056f105367a11a7da7b01441993510ea9"
+
+[[files]]
 file = "config/fallingtree.json"
 hash = "d50dc1e6fe28cd2ab580492672b9adf95776beef8222ddfca2ade700f1a9cc02"
 
